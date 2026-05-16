@@ -1,0 +1,17 @@
+/* Stationery / library — kraft paper, handwritten accents */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background:
+    repeating-linear-gradient(0deg, rgba(180, 140, 90, 0.03) 0, rgba(180, 140, 90, 0.03) 1px, transparent 1px, transparent 32px),
+    #f9f2e2;
+  color: #3d2f1a;
+  font-family: 'Lora', 'Noto Sans TC', Georgia, serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+button { font-family: inherit; cursor: pointer; border: none; outline: none; }
